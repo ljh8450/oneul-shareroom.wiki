@@ -40,4 +40,6 @@
 
 <!-- 실제 개발 기록을 작성한 날부터 최신순으로 링크를 추가합니다. -->
 
+- [26-23-11](https://github.com/ljh8450/oneul-shareroom/wiki/26%E2%80%9023%E2%80%9011) · 서비스 이름 확정, 공개 저장소와 Wiki 개설, 프로토타입 GIF
+
 [프로젝트 README](https://github.com/ljh8450/oneul-shareroom/blob/main/README.md)
