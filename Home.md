@@ -32,7 +32,7 @@
 
 ## 데일리 개발 기록
 
-- 한국 시간 기준으로 개발한 날짜마다 [기록 양식](https://github.com/ljh8450/oneul-shareroom/wiki/Daily-Log-Template)을 복사해 새 Wiki 페이지를 만듭니다. 제목은 `yy-dd-mm`를 사용합니다. 예를 들어 2026년 11월 23일 페이지는 `26-23-11`이며 Markdown 파일명은 `26-23-11.md`입니다.
+- 한국 시간 기준으로 개발한 날짜마다 [기록 양식](https://github.com/ljh8450/oneul-shareroom/wiki/Daily-Log-Template)을 복사해 새 Wiki 페이지를 만듭니다. 제목은 `yy-mm-dd`를 사용합니다. 예를 들어 2026년 11월 23일 페이지는 `26-11-23`이며 Markdown 파일명은 `26-11-23.md`입니다.
 - 하루 동안 확인한 변경, 피드백과 근거, 바뀐 결정, 다음에 검증할 일을 짧게 적습니다. 테스트는 통과·실패·미실행을 구분하고, 실행한 환경이나 확인할 수 있는 근거를 남깁니다.
 - 새 글을 작성하면 아래 목록에 최신순으로 연결합니다. 실제 이슈·PR·커밋이 있을 때 함께 링크합니다.
 
@@ -40,6 +40,6 @@
 
 <!-- 실제 개발 기록을 작성한 날부터 최신순으로 링크를 추가합니다. -->
 
-- [26-23-11](https://github.com/ljh8450/oneul-shareroom/wiki/26%E2%80%9023%E2%80%9011) · 서비스 이름 확정, 공개 저장소와 Wiki 개설, 프로토타입 GIF
+- [26-11-23](https://github.com/ljh8450/oneul-shareroom/wiki/26%E2%80%9011%E2%80%9023) · 서비스 이름 확정, 공개 저장소와 Wiki 개설, 프로토타입 GIF
 
 [프로젝트 README](https://github.com/ljh8450/oneul-shareroom/blob/main/README.md)
