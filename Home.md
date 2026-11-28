@@ -40,6 +40,7 @@
 
 <!-- 실제 개발 기록을 작성한 날부터 최신순으로 링크를 추가합니다. -->
 
+- [26-11-28](https://github.com/ljh8450/oneul-shareroom/wiki/26-11-28) · 오늘 화면과 회차 운영의 연결, 팀장과 서비스 운영자 역할
 - [26-11-23](https://github.com/ljh8450/oneul-shareroom/wiki/26%E2%80%9011%E2%80%9023) · 서비스 이름 확정, 공개 저장소와 Wiki 개설, 프로토타입 GIF
 
 [프로젝트 README](https://github.com/ljh8450/oneul-shareroom/blob/main/README.md)
