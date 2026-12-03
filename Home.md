@@ -40,6 +40,7 @@
 
 <!-- 실제 개발 기록을 작성한 날부터 최신순으로 링크를 추가합니다. -->
 
+- [26-12-03](https://github.com/ljh8450/oneul-shareroom/wiki/26-12-03) · 오늘 목록 실기기 인수, 비공개 2인 파일럿과 회차 동작 영상
 - [26-11-29](https://github.com/ljh8450/oneul-shareroom/wiki/26-11-29) · 지난 양식·합의로 발표 준비 시작, 일정 확정, 유료 코호트 검증
 - [26-11-28](https://github.com/ljh8450/oneul-shareroom/wiki/26-11-28) · 오늘 화면과 회차 운영의 연결, 팀장과 서비스 운영자 역할
 - [26-11-23](https://github.com/ljh8450/oneul-shareroom/wiki/26%E2%80%9011%E2%80%9023) · 서비스 이름 확정, 공개 저장소와 Wiki 개설, 프로토타입 GIF
