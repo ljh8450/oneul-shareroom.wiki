@@ -1,6 +1,8 @@
 # 오늘, 공유함 개발 기획안
 
-스터디와 소규모 프로젝트에서 **지난 모임의 결정을 오늘 할 일로 이어 가는 것**이 목표다. 팀은 같은 회차에서 다음 일정과 근거 자료를 찾고, 멤버는 자신의 일정과 준비를 한 화면에서 확인한다.
+**나의 계획부터 우리의 약속까지 오늘 하루를 함께하는 플래너**
+
+오늘 화면에서 내 일정과 할 일을 확인하고 모임에서 맡은 준비도 함께 관리한다. 팀원은 회차를 열어 다음 모임 시간과 발표 자료를 찾을 수 있다.
 
 [서비스 열기](https://oneul-shareroom.onrender.com/) | [36초 영상](https://raw.githubusercontent.com/wiki/ljh8450/oneul-shareroom/26-12-14-assets/tour.mp4) | [12월 14일 변경 기록](https://github.com/ljh8450/oneul-shareroom/wiki/26%E2%80%9012%E2%80%9014) | [초기 개발 기획안](https://github.com/ljh8450/oneul-shareroom/wiki/초기-개발-기획안)
 
