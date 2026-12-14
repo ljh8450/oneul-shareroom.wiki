@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1370" viewBox="0 0 1440 1370" role="img" aria-labelledby="title desc" font-family="Noto Sans KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif" letter-spacing="-.35"><title id="title">응답이 끊겨 다시 저장하면, 할 일도 두 개가 될까?</title><desc id="desc">React가 요청 키를 붙이고 Render가 TLS를 종료한 뒤 Spring Boot에서 요청을 처리합니다. PostgreSQL에서 요청 키와 할 일을 하나의 트랜잭션으로 저장합니다. 같은 요청의 재시도에는 기존 결과를 반환합니다.</desc>
+<rect x="0" y="0" width="1440" height="1370" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5" />
+<rect x="0" y="0" width="1440" height="176" rx="0" fill="#103b35" stroke="none" stroke-width="1.5" />
+<g transform="translate(44 22) scale(.70)"><rect x="5" y="10" width="34" height="44" rx="5" fill="#afe29c" transform="rotate(-15 22 32)"/><rect x="18" y="16" width="34" height="44" rx="5" fill="#f7fce9" transform="rotate(12 35 38)"/></g>
+<text x="97" y="51" font-size="21" font-weight="750" text-anchor="start" fill="#ccf3d6"  >오늘, 공유함</text>
+<path d="M238 32L238 53" fill="none" stroke="#658a7e" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" />
+<text x="260" y="51" font-size="20" font-weight="660" text-anchor="start" fill="#b5eacf"  >설계 사례   /   할 일 저장</text>
+<text x="44" y="108" font-size="43" font-weight="800" text-anchor="start" fill="#ffffff"  data-limit="1295">응답이 끊겨 다시 저장하면, 할 일도 두 개가 될까?</text>
+<text x="46" y="150" font-size="22" font-weight="500" text-anchor="start" fill="#d6eae4"  data-limit="1345">‘발표 준비하기’를 저장한 직후 응답이 끊긴 상황입니다. 같은 계정에서 같은 요청 키와 내용으로 다시 시도합니다.</text>
+<rect x="1154" y="39" width="28" height="6" rx="3" fill="#49766a" stroke="none" stroke-width="1.5" />
+<rect x="1190" y="39" width="28" height="6" rx="3" fill="#49766a" stroke="none" stroke-width="1.5" />
+<rect x="1226" y="39" width="28" height="6" rx="3" fill="#49766a" stroke="none" stroke-width="1.5" />
+<rect x="1262" y="39" width="28" height="6" rx="3" fill="#49766a" stroke="none" stroke-width="1.5" />
+<rect x="1298" y="39" width="28" height="6" rx="3" fill="#b7ed9e" stroke="none" stroke-width="1.5" />
+<text x="1393" y="51" font-size="25" font-weight="760" text-anchor="end" fill="#c3efb9" font-family="Consolas, Menlo, monospace" data-limit="65">04</text>
+<g id="participants">
+<rect x="46" y="209" width="294" height="111" rx="16" fill="#e2f4eb" stroke="none" stroke-width="1.5" />
+<g transform="translate(69 230) scale(1.03125)">
+<path d="M2 4h28v24H2zM2 11h28M7 7.5h.2M11 7.5h.2M9 19l4 4 9-8" fill="none" stroke="#006957" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.05" />
+</g>
+<text x="116" y="258" font-size="25" font-weight="750" text-anchor="start" fill="#006957"  >React</text>
+<text x="69" y="296" font-size="20" font-weight="560" text-anchor="start" fill="#103934"  >사용자 입력과 재시도</text>
+<rect x="379" y="209" width="302" height="111" rx="16" fill="#e9f1fc" stroke="none" stroke-width="1.5" />
+<g transform="translate(402 230) scale(1.03125)">
+<path d="M4 12h7v8H4zM21 3h7v7h-7zM21 22h7v7h-7zM11 16h5V6.5h5M16 16v9.5h5" fill="none" stroke="#215a9d" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.05" />
+</g>
+<text x="449" y="258" font-size="25" font-weight="750" text-anchor="start" fill="#215a9d"  >Render LB</text>
+<text x="402" y="296" font-size="20" font-weight="560" text-anchor="start" fill="#103934"  >TLS 종료 · 요청 전달</text>
+<rect x="734" y="209" width="320" height="111" rx="16" fill="#e2f4eb" stroke="none" stroke-width="1.5" />
+<g transform="translate(757 230) scale(1.03125)">
+<path d="M16 2L2 9l14 7 14-7zM2 16l14 7 14-7M2 23l14 7 14-7" fill="none" stroke="#006957" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.05" />
+</g>
+<text x="804" y="258" font-size="25" font-weight="750" text-anchor="start" fill="#006957"  >Spring Boot</text>
+<text x="757" y="296" font-size="20" font-weight="560" text-anchor="start" fill="#103934"  >내장 Tomcat · MVC</text>
+<rect x="1100" y="209" width="294" height="111" rx="16" fill="#e2f4eb" stroke="none" stroke-width="1.5" />
+<g transform="translate(1123 230) scale(1.03125)">
+<path d="M4 8a12 5 0 1 0 24 0a12 5 0 1 0 -24 0M4 8v16a12 5 0 0 0 24 0V8M4 16a12 5 0 0 0 24 0" fill="none" stroke="#006957" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.05" />
+</g>
+<text x="1170" y="258" font-size="25" font-weight="750" text-anchor="start" fill="#006957"  >PostgreSQL</text>
+<text x="1123" y="296" font-size="20" font-weight="560" text-anchor="start" fill="#103934"  >Supabase · 영구 저장</text>
+<path d="M348 264L366 264" fill="none" stroke="#215a9d" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" />
+<path d="M370 264L361.93 268.41L361.93 259.59Z" fill="#215a9d" stroke="#215a9d" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" />
+<path d="M689 264L721 264" fill="none" stroke="#215a9d" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" />
+<path d="M725 264L716.93 268.41L716.93 259.59Z" fill="#215a9d" stroke="#215a9d" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" />
+<path d="M1062 264L1087 264" fill="none" stroke="#215a9d" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" />
+<path d="M1091 264L1082.93 268.41L1082.93 259.59Z" fill="#215a9d" stroke="#215a9d" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" />
+</g>
+<g id="first-attempt">
+<rect x="46" y="348" width="1348" height="57" rx="10" fill="#f5f8f6" stroke="none" stroke-width="1.5" />
+<rect x="59" y="358" width="53" height="37" rx="18.5" fill="#006957" stroke="none" stroke-width="1.5" />
+<text x="85.5" y="382.96" font-size="19" font-weight="740" text-anchor="middle" fill="#ffffff"  data-limit="40">1</text>
+<text x="130" y="386" font-size="23" font-weight="770" text-anchor="start" fill="#103934"  >첫 요청  ·  서버는 할 일을 저장했습니다.</text>
+<text x="1370" y="385" font-size="20" font-weight="660" text-anchor="end" fill="#006957"  >POST /api/planner/tasks</text>
+<path d="M193 405L193 601" fill="none" stroke="#acc8c0" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" stroke-dasharray="4 7"/>
+<path d="M530 405L530 601" fill="none" stroke="#acc8c0" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" stroke-dasharray="4 7"/>
+<path d="M894 405L894 601" fill="none" stroke="#acc8c0" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" stroke-dasharray="4 7"/>
+<path d="M1247 405L1247 601" fill="none" stroke="#acc8c0" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" stroke-dasharray="4 7"/>
+<path d="M195 468L523 468" fill="none" stroke="#006957" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" />
+<path d="M527 468L515.90 474.06L515.90 461.94Z" fill="#006957" stroke="#006957" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" />
+<circle cx="193" cy="468" r="5" fill="#006957" stroke="none" stroke-width="0"/>
+<text x="361.5" y="452" font-size="21" font-weight="730" text-anchor="middle" fill="#006957"  data-limit="317">HTTPS  ·  요청 키 K</text>
+<text x="361.5" y="499" font-size="19" font-weight="550" text-anchor="middle" fill="#3e5d5c"  data-limit="317">세션과 CSRF 토큰 포함</text>
+<path d="M532 468L887 468" fill="none" stroke="#006957" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" />
+<path d="M891 468L879.90 474.06L879.90 461.94Z" fill="#006957" stroke="#006957" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" />
+<circle cx="530" cy="468" r="5" fill="#006957" stroke="none" stroke-width="0"/>
+<text x="712" y="452" font-size="21" font-weight="730" text-anchor="middle" fill="#006957"  data-limit="344">HTTP  ·  앱 포트</text>
+<text x="712" y="499" font-size="19" font-weight="550" text-anchor="middle" fill="#3e5d5c"  data-limit="344">계정 확인 후 서비스 호출</text>
+<path d="M896 468L1240 468" fill="none" stroke="#006957" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" />
+<path d="M1244 468L1232.90 474.06L1232.90 461.94Z" fill="#006957" stroke="#006957" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" />
+<circle cx="894" cy="468" r="5" fill="#006957" stroke="none" stroke-width="0"/>
+<text x="1070.5" y="452" font-size="21" font-weight="730" text-anchor="middle" fill="#006957"  data-limit="333">JDBC  ·  트랜잭션 1개</text>
+<text x="1070.5" y="499" font-size="19" font-weight="550" text-anchor="middle" fill="#3e5d5c"  data-limit="333">키와 할 일을 함께 기록</text>
+<circle cx="1247" cy="562" r="5" fill="#215a9d" stroke="none" stroke-width="0"/>
+<path d="M1243 562L900 562" fill="none" stroke="#215a9d" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" stroke-dasharray="9 7"/>
+<path d="M896 562L907.10 555.94L907.10 568.06Z" fill="#215a9d" stroke="#215a9d" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" />
+<text x="1070.5" y="546" font-size="20" font-weight="720" text-anchor="middle" fill="#215a9d"  >COMMIT 완료</text>
+<path d="M891 562L536 562" fill="none" stroke="#215a9d" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" stroke-dasharray="9 7"/>
+<path d="M532 562L543.10 555.94L543.10 568.06Z" fill="#215a9d" stroke="#215a9d" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" />
+<text x="712" y="546" font-size="22" font-weight="700" text-anchor="middle" fill="#215a9d" font-family="Consolas, Menlo, monospace" data-limit="300">201 Created</text>
+<path d="M527 562L365 562" fill="none" stroke="#b2392e" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" stroke-dasharray="8 7"/>
+<path d="M341 551L363 573M363 551L341 573" fill="none" stroke="#b2392e" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" />
+<text x="351" y="540" font-size="20" font-weight="760" text-anchor="middle" fill="#b2392e"  >응답 유실</text>
+<rect x="63" y="545" width="197" height="38" rx="19" fill="#ffede9" stroke="none" stroke-width="1.5" />
+<text x="161.5" y="570.12" font-size="18" font-weight="740" text-anchor="middle" fill="#b2392e"  data-limit="184">저장 결과를 모름</text>
+</g>
+<g id="retry">
+<rect x="46" y="612" width="1348" height="57" rx="10" fill="#f5f8f6" stroke="none" stroke-width="1.5" />
+<rect x="59" y="622" width="53" height="37" rx="18.5" fill="#215a9d" stroke="none" stroke-width="1.5" />
+<text x="85.5" y="646.96" font-size="19" font-weight="740" text-anchor="middle" fill="#ffffff"  data-limit="40">2</text>
+<text x="130" y="650" font-size="23" font-weight="770" text-anchor="start" fill="#103934"  >같은 요청을 다시 보냅니다.</text>
+<text x="1370" y="649" font-size="20" font-weight="660" text-anchor="end" fill="#215a9d"  >같은 사용자  +  같은 작업  +  같은 키 K</text>
+<path d="M193 669L193 863" fill="none" stroke="#acc8c0" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" stroke-dasharray="4 7"/>
+<path d="M530 669L530 863" fill="none" stroke="#acc8c0" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" stroke-dasharray="4 7"/>
+<path d="M894 669L894 863" fill="none" stroke="#acc8c0" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" stroke-dasharray="4 7"/>
+<path d="M1247 669L1247 863" fill="none" stroke="#acc8c0" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" stroke-dasharray="4 7"/>
+<path d="M195 730L523 730" fill="none" stroke="#006957" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" />
+<path d="M527 730L515.90 736.06L515.90 723.94Z" fill="#006957" stroke="#006957" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" />
+<circle cx="193" cy="730" r="5" fill="#006957" stroke="none" stroke-width="0"/>
+<text x="361.5" y="714" font-size="21" font-weight="730" text-anchor="middle" fill="#006957"  data-limit="317">HTTPS  ·  같은 키 K</text>
+<text x="361.5" y="761" font-size="19" font-weight="550" text-anchor="middle" fill="#3e5d5c"  data-limit="317">같은 내용으로 다시 저장</text>
+<path d="M532 730L887 730" fill="none" stroke="#006957" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" />
+<path d="M891 730L879.90 736.06L879.90 723.94Z" fill="#006957" stroke="#006957" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" />
+<circle cx="530" cy="730" r="5" fill="#006957" stroke="none" stroke-width="0"/>
+<text x="712" y="714" font-size="21" font-weight="730" text-anchor="middle" fill="#006957"  data-limit="344">HTTP  ·  새 요청</text>
+<text x="712" y="761" font-size="19" font-weight="550" text-anchor="middle" fill="#3e5d5c"  data-limit="344">TodayService로 전달</text>
+<path d="M896 730L1240 730" fill="none" stroke="#006957" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" />
+<path d="M1244 730L1232.90 736.06L1232.90 723.94Z" fill="#006957" stroke="#006957" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" />
+<circle cx="894" cy="730" r="5" fill="#006957" stroke="none" stroke-width="0"/>
+<text x="1070.5" y="714" font-size="21" font-weight="730" text-anchor="middle" fill="#006957"  data-limit="333">요청 기록 조회</text>
+<text x="1070.5" y="761" font-size="19" font-weight="550" text-anchor="middle" fill="#3e5d5c"  data-limit="333">같은 키가 이미 존재</text>
+<circle cx="1247" cy="825" r="5" fill="#215a9d" stroke="none" stroke-width="0"/>
+<path d="M1243 825L901 825" fill="none" stroke="#215a9d" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" stroke-dasharray="9 7"/>
+<path d="M897 825L908.10 818.94L908.10 831.06Z" fill="#215a9d" stroke="#215a9d" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" />
+<text x="1070.5" y="808" font-size="20" font-weight="720" text-anchor="middle" fill="#215a9d"  >요청 해시와 기존 ID 반환</text>
+<path d="M891 825L537 825" fill="none" stroke="#215a9d" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" stroke-dasharray="9 7"/>
+<path d="M533 825L544.10 818.94L544.10 831.06Z" fill="#215a9d" stroke="#215a9d" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" />
+<text x="712" y="808" font-size="20" font-weight="740" text-anchor="middle" fill="#215a9d"  >200 OK  ·  기존 할 일</text>
+<path d="M527 825L199 825" fill="none" stroke="#215a9d" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" stroke-dasharray="9 7"/>
+<path d="M195 825L206.10 818.94L206.10 831.06Z" fill="#215a9d" stroke="#215a9d" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" />
+<text x="361.5" y="808" font-size="20" font-weight="720" text-anchor="middle" fill="#215a9d"  >기존 할 일 수신</text>
+</g>
+<g id="result">
+<rect x="46" y="875" width="1348" height="126" rx="18" fill="#103934" stroke="none" stroke-width="1.5" />
+<circle cx="112" cy="938" r="36" fill="#b8efb1" stroke="none" stroke-width="0"/>
+<g transform="translate(92 918) scale(1.25)">
+<path d="M24 14v14H4V5h16M10 15l5 5L29 5" fill="none" stroke="#103934" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.05" />
+</g>
+<text x="173" y="929" font-size="31" font-weight="790" text-anchor="start" fill="#ffffff"  >저장 요청 2회, 생성된 할 일 1건</text>
+<text x="173" y="970" font-size="20" font-weight="550" text-anchor="start" fill="#ccebdc"  >같은 키라도 내용이 다르면 409 Conflict로 거절합니다.</text>
+<path d="M773 898L773 979" fill="none" stroke="#507770" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" />
+<text x="804" y="925" font-size="20" font-weight="740" text-anchor="start" fill="#b8efb1"  >어디까지 확인했나</text>
+<text x="804" y="961" font-size="20" font-weight="550" text-anchor="start" fill="#ffffff"  data-limit="561">격리 DB 인수 시험에서 한 건만 남은 것을 확인했습니다.</text>
+</g>
+<rect x="46" y="1032" width="46" height="36" rx="9" fill="#006957" stroke="none" stroke-width="1.5" />
+<text x="69" y="1057" font-size="20" font-weight="730" text-anchor="middle" fill="#ffffff" font-family="Consolas, Menlo, monospace" data-limit="40">3</text>
+<text x="108" y="1060" font-size="28" font-weight="760" text-anchor="start" fill="#103934"  >왜 TCP 재전송만으로는 부족할까?</text>
+<text x="1393" y="1059" font-size="19" font-weight="550" text-anchor="end" fill="#506966"  >전송 계층이 보장하는 것과 앱이 판단해야 할 것</text>
+<rect x="46" y="1088" width="438" height="191" rx="16" fill="#e9f1fc" stroke="none" stroke-width="1.5" />
+<g transform="translate(66 1111) scale(1)">
+<path d="M5 5h7v7H5zM20 20h7v7h-7zM12 8h9q6 0 6 6v2M20 24h-9q-6 0-6-6v-2" fill="none" stroke="#215a9d" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.05" />
+</g>
+<text x="112" y="1137" font-size="23" font-weight="755" text-anchor="start" fill="#215a9d"  >TCP가 복구하는 것</text>
+<text x="68" y="1183" font-size="21" font-weight="520" text-anchor="start" fill="#103934"  data-limit="394">연결 안에서 유실된 데이터를</text>
+<text x="68" y="1216" font-size="21" font-weight="520" text-anchor="start" fill="#103934"  data-limit="394">다시 보내 순서대로 전달합니다.</text>
+<text x="68" y="1249" font-size="21" font-weight="520" text-anchor="start" fill="#103934"  data-limit="394">DB 저장 여부는 알 수 없습니다.</text>
+<rect x="501" y="1088" width="438" height="191" rx="16" fill="#e2f4eb" stroke="none" stroke-width="1.5" />
+<g transform="translate(521 1111) scale(1)">
+<path d="M16 2L2 9l14 7 14-7zM2 16l14 7 14-7M2 23l14 7 14-7" fill="none" stroke="#006957" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.05" />
+</g>
+<text x="567" y="1137" font-size="23" font-weight="755" text-anchor="start" fill="#006957"  >Spring이 판단하는 것</text>
+<text x="523" y="1183" font-size="21" font-weight="520" text-anchor="start" fill="#103934"  data-limit="394">사용자와 작업, 요청 키를 찾고</text>
+<text x="523" y="1216" font-size="21" font-weight="520" text-anchor="start" fill="#103934"  data-limit="394">내용의 해시까지 비교합니다.</text>
+<text x="523" y="1249" font-size="21" font-weight="520" text-anchor="start" fill="#103934"  data-limit="394">같은 요청이면 기존 ID를 씁니다.</text>
+<rect x="956" y="1088" width="438" height="191" rx="16" fill="#f1edfc" stroke="none" stroke-width="1.5" />
+<g transform="translate(976 1111) scale(1)">
+<path d="M4 8a12 5 0 1 0 24 0a12 5 0 1 0 -24 0M4 8v16a12 5 0 0 0 24 0V8M4 16a12 5 0 0 0 24 0" fill="none" stroke="#6546a1" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.05" />
+</g>
+<text x="1022" y="1137" font-size="23" font-weight="755" text-anchor="start" fill="#6546a1"  >DB가 보장하는 것</text>
+<text x="978" y="1183" font-size="21" font-weight="520" text-anchor="start" fill="#103934"  data-limit="394">기본 키로 중복 등록을 막습니다.</text>
+<text x="978" y="1216" font-size="21" font-weight="520" text-anchor="start" fill="#103934"  data-limit="394">요청 기록과 할 일을 함께 커밋해</text>
+<text x="978" y="1249" font-size="21" font-weight="520" text-anchor="start" fill="#103934"  data-limit="394">둘 중 하나만 남지 않게 합니다.</text>
+<path d="M46 1312L1394 1312" fill="none" stroke="#d6e3df" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" />
+<text x="46" y="1347" font-size="17" font-weight="510" text-anchor="start" fill="#506966"  data-limit="1030">K는 예시 요청 키입니다. 격리 DB 시험은 6768e86 기준입니다. 27fb89d에서는 모의 API로 키 재사용을 확인했습니다.</text>
+<text x="1394" y="1347" font-size="18" font-weight="600" text-anchor="end" fill="#506966" font-family="Consolas, Menlo, monospace" data-limit="305">2026.12.15   /   27fb89d</text>
+</svg>

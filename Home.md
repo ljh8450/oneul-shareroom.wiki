@@ -4,7 +4,7 @@
 
 오늘 화면에서 내 일정과 할 일을 확인하고 모임에서 맡은 준비도 함께 관리한다. 팀원은 회차를 열어 다음 모임 시간과 발표 자료를 찾을 수 있다.
 
-[서비스 열기](https://oneul-shareroom.onrender.com/) | [36초 영상](https://raw.githubusercontent.com/wiki/ljh8450/oneul-shareroom/26-12-14-assets/tour.mp4) | [12월 14일 변경 기록](https://github.com/ljh8450/oneul-shareroom/wiki/26%E2%80%9012%E2%80%9014) | [초기 개발 기획안](https://github.com/ljh8450/oneul-shareroom/wiki/초기-개발-기획안)
+[서비스 열기](https://oneul-shareroom.onrender.com/) | [36초 영상](https://raw.githubusercontent.com/wiki/ljh8450/oneul-shareroom/26-12-14-assets/tour.mp4) | [서비스 아키텍처](https://github.com/ljh8450/oneul-shareroom/wiki/서비스-아키텍처) | [12월 14일 변경 기록](https://github.com/ljh8450/oneul-shareroom/wiki/26%E2%80%9012%E2%80%9014) | [초기 개발 기획안](https://github.com/ljh8450/oneul-shareroom/wiki/초기-개발-기획안)
 
 ## 한 번의 모임이 다음 모임으로 이어지는 과정
 

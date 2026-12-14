@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1500" viewBox="0 0 1440 1500" role="img" aria-labelledby="title desc" font-family="Noto Sans KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif" letter-spacing="-.35"><title id="title">HTTPS 요청은 어디서 끝나고, 앱은 어디서 실행될까?</title><desc id="desc">Render의 로드밸런서가 TLS를 종료하고 HTTP로 단일 인스턴스에 전달합니다. 내장 Tomcat이 Spring Boot 안에서 요청을 받고 정적 파일과 API가 같은 도메인을 사용합니다. 워커는 같은 프로세스에서 실행합니다.</desc>
+<rect x="0" y="0" width="1440" height="1500" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5" />
+<rect x="0" y="0" width="1440" height="176" rx="0" fill="#103b35" stroke="none" stroke-width="1.5" />
+<g transform="translate(44 22) scale(.70)"><rect x="5" y="10" width="34" height="44" rx="5" fill="#afe29c" transform="rotate(-15 22 32)"/><rect x="18" y="16" width="34" height="44" rx="5" fill="#f7fce9" transform="rotate(12 35 38)"/></g>
+<text x="97" y="51" font-size="21" font-weight="750" text-anchor="start" fill="#ccf3d6"  >오늘, 공유함</text>
+<path d="M238 32L238 53" fill="none" stroke="#658a7e" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" />
+<text x="260" y="51" font-size="20" font-weight="660" text-anchor="start" fill="#b5eacf"  >인프라와 배포</text>
+<text x="44" y="108" font-size="43" font-weight="800" text-anchor="start" fill="#ffffff"  data-limit="1295">HTTPS 요청은 어디서 끝나고, 앱은 어디서 실행될까?</text>
+<text x="46" y="150" font-size="22" font-weight="500" text-anchor="start" fill="#d6eae4"  data-limit="1345">Render가 공개 연결을 받고 Docker 컨테이너 하나에서 화면과 API를 제공합니다. DB와 외부 서비스는 별도로 연결합니다.</text>
+<rect x="1154" y="39" width="28" height="6" rx="3" fill="#49766a" stroke="none" stroke-width="1.5" />
+<rect x="1190" y="39" width="28" height="6" rx="3" fill="#49766a" stroke="none" stroke-width="1.5" />
+<rect x="1226" y="39" width="28" height="6" rx="3" fill="#49766a" stroke="none" stroke-width="1.5" />
+<rect x="1262" y="39" width="28" height="6" rx="3" fill="#b7ed9e" stroke="none" stroke-width="1.5" />
+<rect x="1298" y="39" width="28" height="6" rx="3" fill="#49766a" stroke="none" stroke-width="1.5" />
+<text x="1393" y="51" font-size="25" font-weight="760" text-anchor="end" fill="#c3efb9" font-family="Consolas, Menlo, monospace" data-limit="65">03</text>
+<rect x="46" y="202" width="46" height="36" rx="9" fill="#006957" stroke="none" stroke-width="1.5" />
+<text x="69" y="227" font-size="20" font-weight="730" text-anchor="middle" fill="#ffffff" font-family="Consolas, Menlo, monospace" data-limit="40">A</text>
+<text x="108" y="230" font-size="28" font-weight="760" text-anchor="start" fill="#103934"  >브라우저에서 운영 앱까지</text>
+<text x="1393" y="229" font-size="19" font-weight="550" text-anchor="end" fill="#506966"  >oneul-shareroom.onrender.com</text>
+<g id="ingress">
+<rect x="46" y="265" width="289" height="110" rx="16" fill="#ffffff" stroke="#d6e3df" stroke-width="1.7" />
+<rect x="63" y="296" width="48" height="48" rx="12" fill="#e9f1fc" stroke="none" stroke-width="1.5" />
+<g transform="translate(71.64 304.64) scale(0.96)">
+<path d="M3 4h26v18H3zM16 22v6M10 28h12M3 17h26" fill="none" stroke="#215a9d" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.05" />
+</g>
+<text x="126" y="317" font-size="24" font-weight="740" text-anchor="start" fill="#103934"  data-limit="199">웹 · Android</text>
+<text x="126" y="346" font-size="19" font-weight="520" text-anchor="start" fill="#3e5d5c"  data-limit="199">Chrome 또는 TWA</text>
+<rect x="513" y="265" width="418" height="110" rx="16" fill="#ffffff" stroke="#d6e3df" stroke-width="1.7" />
+<rect x="530" y="296" width="48" height="48" rx="12" fill="#e9f1fc" stroke="none" stroke-width="1.5" />
+<g transform="translate(538.64 304.64) scale(0.96)">
+<path d="M4 12h7v8H4zM21 3h7v7h-7zM21 22h7v7h-7zM11 16h5V6.5h5M16 16v9.5h5" fill="none" stroke="#215a9d" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.05" />
+</g>
+<text x="593" y="317" font-size="25" font-weight="740" text-anchor="start" fill="#103934"  data-limit="328">Render 로드밸런서</text>
+<text x="593" y="346" font-size="19" font-weight="520" text-anchor="start" fill="#3e5d5c"  data-limit="328">리버스 프록시 역할 · TLS 종료</text>
+<rect x="1109" y="265" width="285" height="110" rx="16" fill="#ffffff" stroke="#d6e3df" stroke-width="1.7" />
+<rect x="1126" y="296" width="48" height="48" rx="12" fill="#e2f4eb" stroke="none" stroke-width="1.5" />
+<g transform="translate(1134.64 304.64) scale(0.96)">
+<path d="M3 4h26v10H3zM3 18h26v10H3zM8 9h1M8 23h1M17 9h7M17 23h7" fill="none" stroke="#006957" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.05" />
+</g>
+<text x="1189" y="317" font-size="24" font-weight="740" text-anchor="start" fill="#103934"  data-limit="195">웹 서비스</text>
+<text x="1189" y="346" font-size="19" font-weight="520" text-anchor="start" fill="#3e5d5c"  data-limit="195">싱가포르 · Free</text>
+<path d="M348 320L500 320" fill="none" stroke="#215a9d" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" />
+<path d="M504 320L492.90 326.06L492.90 313.94Z" fill="#215a9d" stroke="#215a9d" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" />
+<path d="M344 320L355.10 313.94L355.10 326.06Z" fill="#215a9d" stroke="#215a9d" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" />
+<text x="424" y="301" font-size="21" font-weight="720" text-anchor="middle" fill="#215a9d"  >HTTPS</text>
+<text x="424" y="352" font-size="19" font-weight="600" text-anchor="middle" fill="#3e5d5c"  >TCP 443</text>
+<path d="M944 320L1096 320" fill="none" stroke="#215a9d" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" />
+<path d="M1100 320L1088.90 326.06L1088.90 313.94Z" fill="#215a9d" stroke="#215a9d" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" />
+<path d="M940 320L951.10 313.94L951.10 326.06Z" fill="#215a9d" stroke="#215a9d" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" />
+<text x="1020" y="301" font-size="21" font-weight="720" text-anchor="middle" fill="#215a9d"  >HTTP</text>
+<text x="1020" y="352" font-size="19" font-weight="600" text-anchor="middle" fill="#3e5d5c"  >앱 포트</text>
+<path d="M1252 376L1252 411" fill="none" stroke="#006957" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" />
+<path d="M1252 415L1245.94 403.90L1258.06 403.90Z" fill="#006957" stroke="#006957" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" />
+</g>
+<g id="app-container">
+<rect x="46" y="422" width="1348" height="454" rx="20" fill="#f5f8f6" stroke="#a3bfb5" stroke-width="2" />
+<rect x="46" y="422" width="1348" height="69" rx="16" fill="#103934" stroke="none" stroke-width="1.5" />
+<rect x="46" y="462" width="1348" height="29" rx="0" fill="#103934" stroke="none" stroke-width="1.5" />
+<g transform="translate(70 441) scale(0.96875)">
+<path d="M16 2L2 9l14 7 14-7zM2 16l14 7 14-7M2 23l14 7 14-7" fill="none" stroke="#b9edc3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.05" />
+</g>
+<text x="118" y="467" font-size="25" font-weight="760" text-anchor="start" fill="#ffffff"  >Docker 컨테이너 1개</text>
+<text x="1369" y="465" font-size="21" font-weight="600" text-anchor="end" fill="#cbebdf"  >Java 25    /    Spring Boot 실행 JAR 1개    /    단일 인스턴스</text>
+<rect x="69" y="512" width="878" height="108" rx="15" fill="#ffffff" stroke="#d6e3df" stroke-width="1.5" />
+<rect x="91" y="538" width="54" height="54" rx="12" fill="#e2f4eb" stroke="none" stroke-width="1.5" />
+<g transform="translate(100.72 547.72) scale(1.08)">
+<path d="M3 4h26v10H3zM3 18h26v10H3zM8 9h1M8 23h1M17 9h7M17 23h7" fill="none" stroke="#006957" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.05" />
+</g>
+<text x="164" y="555" font-size="26" font-weight="770" text-anchor="start" fill="#103934"  >내장 Tomcat  ·  웹 애플리케이션 서버(WAS)</text>
+<text x="164" y="591" font-size="21" font-weight="520" text-anchor="start" fill="#3e5d5c"  >앱 포트에서 HTTP를 받고 서블릿을 실행합니다.</text>
+<path d="M508 620V640H276V656" fill="none" stroke="#006957" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" />
+<path d="M508 640H728V656" fill="none" stroke="#006957" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" />
+<path d="M276 659L271.04 649.92L280.96 649.92Z" fill="#006957" stroke="#006957" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" />
+<path d="M728 659L723.04 649.92L732.96 649.92Z" fill="#006957" stroke="#006957" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" />
+<circle cx="508" cy="640" r="4.2" fill="#006957" stroke="none" stroke-width="0"/>
+<rect x="69" y="668" width="416" height="183" rx="15" fill="#ffffff" stroke="#d6e3df" stroke-width="1.5" />
+<g transform="translate(90 688) scale(1.03125)">
+<path d="M2 4h28v24H2zM2 11h28M7 7.5h.2M11 7.5h.2M9 19l4 4 9-8" fill="none" stroke="#006957" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.05" />
+</g>
+<text x="136" y="715" font-size="23" font-weight="730" text-anchor="start" fill="#103934"  >정적 웹 파일 제공</text>
+<text x="91" y="752" font-size="21" font-weight="680" text-anchor="start" fill="#006957" font-family="Consolas, Menlo, monospace" data-limit="374">/today   ·   /assets/*</text>
+<text x="91" y="791" font-size="20" font-weight="520" text-anchor="start" fill="#3e5d5c"  data-limit="380">Spring이 Vite 빌드 결과를 제공합니다.</text>
+<text x="91" y="822" font-size="20" font-weight="520" text-anchor="start" fill="#3e5d5c"  data-limit="380">브라우저에서 React가 실행됩니다.</text>
+<rect x="506" y="668" width="441" height="183" rx="15" fill="#ffffff" stroke="#d6e3df" stroke-width="1.5" />
+<g transform="translate(527 688) scale(1.03125)">
+<path d="M5 5h7v7H5zM20 20h7v7h-7zM12 8h9q6 0 6 6v2M20 24h-9q-6 0-6-6v-2" fill="none" stroke="#006957" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.05" />
+</g>
+<text x="573" y="715" font-size="23" font-weight="730" text-anchor="start" fill="#103934"  >백엔드 API 처리</text>
+<text x="528" y="752" font-size="21" font-weight="680" text-anchor="start" fill="#006957" font-family="Consolas, Menlo, monospace" data-limit="399">/api/*   ·   Spring MVC</text>
+<text x="528" y="791" font-size="20" font-weight="520" text-anchor="start" fill="#3e5d5c"  data-limit="405">Spring Security가 접근을 검사합니다.</text>
+<text x="528" y="822" font-size="20" font-weight="520" text-anchor="start" fill="#3e5d5c"  data-limit="405">컨트롤러와 서비스가 요청을 처리합니다.</text>
+<rect x="969" y="512" width="401" height="339" rx="15" fill="#f1edfc" stroke="#d9d3ed" stroke-width="1.5" />
+<g transform="translate(993 536) scale(1.0625)">
+<path d="M16 3a13 13 0 1 0 .01 0M16 8v9l6 3" fill="none" stroke="#6546a1" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.05" />
+</g>
+<text x="1041" y="564" font-size="24" font-weight="760" text-anchor="start" fill="#6546a1"  >백그라운드 작업</text>
+<text x="994" y="605" font-size="20" font-weight="580" text-anchor="start" fill="#103934"  >앱 내부의 Spring 스케줄러</text>
+<path d="M993 631L1346 631" fill="none" stroke="#d1c8e7" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" />
+<text x="994" y="671" font-size="23" font-weight="680" text-anchor="start" fill="#6546a1" font-family="Consolas, Menlo, monospace" >AiWorker</text>
+<text x="994" y="703" font-size="20" font-weight="550" text-anchor="start" fill="#3e5d5c"  >DB에서 대기 작업을 가져와 실행</text>
+<text x="994" y="758" font-size="23" font-weight="680" text-anchor="start" fill="#6546a1" font-family="Consolas, Menlo, monospace" >PersonalPushWorker</text>
+<text x="994" y="790" font-size="20" font-weight="550" text-anchor="start" fill="#3e5d5c"  >예약 시각과 발송 권한을 확인</text>
+<text x="994" y="826" font-size="18" font-weight="530" text-anchor="start" fill="#506966"  >각 워커가 활성화된 경우 실행합니다.</text>
+</g>
+<g id="egress">
+<rect x="46" y="908" width="46" height="36" rx="9" fill="#215a9d" stroke="none" stroke-width="1.5" />
+<text x="69" y="933" font-size="20" font-weight="730" text-anchor="middle" fill="#ffffff" font-family="Consolas, Menlo, monospace" data-limit="40">B</text>
+<text x="108" y="936" font-size="28" font-weight="760" text-anchor="start" fill="#103934"  >앱이 연결하는 저장소와 외부 서비스</text>
+<text x="1393" y="935" font-size="19" font-weight="550" text-anchor="end" fill="#506966"  >화살표 위에는 앱에서 연결을 시작하는 구성 요소를 표시했습니다.</text>
+<rect x="46" y="964" width="322" height="50" rx="10" fill="#e2f4eb" stroke="none" stroke-width="1.5" />
+<text x="207" y="997" font-size="20" font-weight="710" text-anchor="middle" fill="#006957"  data-limit="300">JDBC · HikariCP</text>
+<path d="M207 1016L207 1061" fill="none" stroke="#006957" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" />
+<path d="M207 1065L202.04 1055.92L211.96 1055.92Z" fill="#006957" stroke="#006957" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" />
+<text x="221" y="1047" font-size="17" font-weight="620" text-anchor="start" fill="#006957"  >DB 연결</text>
+<rect x="46" y="1070" width="322" height="188" rx="15" fill="#ffffff" stroke="#d6e3df" stroke-width="1.5" />
+<rect x="64" y="1088" width="44" height="44" rx="12" fill="#e2f4eb" stroke="none" stroke-width="1.5" />
+<g transform="translate(71.92 1095.92) scale(0.88)">
+<path d="M4 8a12 5 0 1 0 24 0a12 5 0 1 0 -24 0M4 8v16a12 5 0 0 0 24 0V8M4 16a12 5 0 0 0 24 0" fill="none" stroke="#006957" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.05" />
+</g>
+<text x="119" y="1120" font-size="24" font-weight="760" text-anchor="start" fill="#103934"  >Supabase</text>
+<text x="65" y="1160" font-size="21" font-weight="700" text-anchor="start" fill="#006957"  >PostgreSQL · V38</text>
+<text x="65" y="1201" font-size="20" font-weight="540" text-anchor="start" fill="#3e5d5c"  >세션, 일정, 팀 데이터</text>
+<text x="65" y="1232" font-size="20" font-weight="540" text-anchor="start" fill="#3e5d5c"  >AI 작업과 사용량 기록</text>
+<rect x="388" y="964" width="322" height="50" rx="10" fill="#e9f1fc" stroke="none" stroke-width="1.5" />
+<text x="549" y="997" font-size="20" font-weight="710" text-anchor="middle" fill="#215a9d"  data-limit="300">Spring Security</text>
+<path d="M549 1016L549 1061" fill="none" stroke="#215a9d" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" />
+<path d="M549 1065L544.04 1055.92L553.96 1055.92Z" fill="#215a9d" stroke="#215a9d" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" />
+<text x="563" y="1047" font-size="17" font-weight="620" text-anchor="start" fill="#215a9d"  >OIDC</text>
+<rect x="388" y="1070" width="322" height="188" rx="15" fill="#ffffff" stroke="#d6e3df" stroke-width="1.5" />
+<rect x="406" y="1088" width="44" height="44" rx="12" fill="#e9f1fc" stroke="none" stroke-width="1.5" />
+<g transform="translate(413.92 1095.92) scale(0.88)">
+<path d="M16 3l12 4v8q0 9-12 14Q4 24 4 15V7Z M10 15l4 4 8-8" fill="none" stroke="#215a9d" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.05" />
+</g>
+<text x="461" y="1120" font-size="24" font-weight="760" text-anchor="start" fill="#103934"  >Google 로그인</text>
+<text x="407" y="1160" font-size="21" font-weight="700" text-anchor="start" fill="#215a9d"  >사용자 인증</text>
+<text x="407" y="1201" font-size="20" font-weight="540" text-anchor="start" fill="#3e5d5c"  >브라우저 리디렉션과</text>
+<text x="407" y="1232" font-size="20" font-weight="540" text-anchor="start" fill="#3e5d5c"  >서버의 토큰 교환</text>
+<rect x="730" y="964" width="322" height="50" rx="10" fill="#f1edfc" stroke="none" stroke-width="1.5" />
+<text x="891" y="997" font-size="20" font-weight="710" text-anchor="middle" fill="#6546a1"  data-limit="300">AiWorker · RestClient</text>
+<path d="M891 1016L891 1061" fill="none" stroke="#6546a1" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" />
+<path d="M891 1065L886.04 1055.92L895.96 1055.92Z" fill="#6546a1" stroke="#6546a1" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" />
+<text x="905" y="1047" font-size="17" font-weight="620" text-anchor="start" fill="#6546a1"  >HTTPS</text>
+<rect x="730" y="1070" width="322" height="188" rx="15" fill="#ffffff" stroke="#d6e3df" stroke-width="1.5" />
+<rect x="748" y="1088" width="44" height="44" rx="12" fill="#f1edfc" stroke="none" stroke-width="1.5" />
+<g transform="translate(755.92 1095.92) scale(0.88)">
+<path d="M14 4Q15 15 26 16Q15 17 14 28Q13 17 2 16Q13 15 14 4ZM26 2V10M22 6H30" fill="none" stroke="#6546a1" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.05" />
+</g>
+<text x="803" y="1120" font-size="24" font-weight="760" text-anchor="start" fill="#103934"  >OpenAI API</text>
+<text x="749" y="1160" font-size="21" font-weight="700" text-anchor="start" fill="#6546a1"  >음성 전사 · 초안 생성</text>
+<text x="749" y="1201" font-size="20" font-weight="540" text-anchor="start" fill="#3e5d5c"  >API 호출 전 한도 확인</text>
+<text x="749" y="1232" font-size="20" font-weight="540" text-anchor="start" fill="#3e5d5c"  >생성 결과를 DB에 저장</text>
+<rect x="1072" y="964" width="322" height="50" rx="10" fill="#f1edfc" stroke="none" stroke-width="1.5" />
+<text x="1233" y="997" font-size="20" font-weight="710" text-anchor="middle" fill="#6546a1"  data-limit="300">WebPushSender</text>
+<path d="M1233 1016L1233 1061" fill="none" stroke="#6546a1" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" />
+<path d="M1233 1065L1228.04 1055.92L1237.96 1055.92Z" fill="#6546a1" stroke="#6546a1" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" />
+<text x="1247" y="1047" font-size="17" font-weight="620" text-anchor="start" fill="#6546a1"  >HTTPS</text>
+<rect x="1072" y="1070" width="322" height="188" rx="15" fill="#ffffff" stroke="#d6e3df" stroke-width="1.5" />
+<rect x="1090" y="1088" width="44" height="44" rx="12" fill="#f1edfc" stroke="none" stroke-width="1.5" />
+<g transform="translate(1097.92 1095.92) scale(0.88)">
+<path d="M5 23h22l-3-5v-5a8 8 0 0 0-16 0v5zM13 27a3 3 0 0 0 6 0M16 2v3" fill="none" stroke="#6546a1" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.05" />
+</g>
+<text x="1145" y="1120" font-size="24" font-weight="760" text-anchor="start" fill="#103934"  >Web Push</text>
+<text x="1091" y="1160" font-size="21" font-weight="700" text-anchor="start" fill="#6546a1"  >브라우저 푸시 서비스</text>
+<text x="1091" y="1201" font-size="20" font-weight="540" text-anchor="start" fill="#3e5d5c"  >구독한 기기로 전달</text>
+<text x="1091" y="1232" font-size="20" font-weight="540" text-anchor="start" fill="#3e5d5c"  >발송 결과를 DB에 기록</text>
+</g>
+<rect x="46" y="1295" width="1348" height="118" rx="15" fill="#fff1e2" stroke="none" stroke-width="1.5" />
+<text x="70" y="1341" font-size="23" font-weight="760" text-anchor="start" fill="#9f461a"  >한 인스턴스의 한계</text>
+<text x="342" y="1340" font-size="21" font-weight="570" text-anchor="start" fill="#103934"  >웹과 워커가 CPU와 DB 연결을 공유합니다. pilot 설정의 HikariCP 연결 상한은 4개입니다.</text>
+<text x="342" y="1379" font-size="20" font-weight="520" text-anchor="start" fill="#3e5d5c"  >부하가 늘면 API 응답 시간과 DB 연결 대기, AI 작업 대기를 함께 측정해 워커 분리 여부를 판단합니다.</text>
+<path d="M46 1442L1394 1442" fill="none" stroke="#d6e3df" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" />
+<text x="46" y="1477" font-size="17" font-weight="510" text-anchor="start" fill="#506966"  data-limit="1030">별도 Nginx나 자체 로드밸런서는 두지 않습니다. 통화 미디어 경로는 TCP/IP 그림에서 설명합니다.</text>
+<text x="1394" y="1477" font-size="18" font-weight="600" text-anchor="end" fill="#506966" font-family="Consolas, Menlo, monospace" data-limit="305">2026.12.15   /   27fb89d</text>
+</svg>
