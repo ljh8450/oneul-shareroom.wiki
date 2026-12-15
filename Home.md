@@ -4,7 +4,7 @@
 
 오늘 화면에서 내 일정과 할 일을 확인하고 모임에서 맡은 준비도 함께 관리한다. 팀원은 회차를 열어 다음 모임 시간과 발표 자료를 찾을 수 있다.
 
-[서비스 열기](https://oneul-shareroom.onrender.com/) | [12월 14일 실기기 영상](https://raw.githubusercontent.com/wiki/ljh8450/oneul-shareroom/26-12-14-assets/tour.mp4) | [서비스 아키텍처](https://github.com/ljh8450/oneul-shareroom/wiki/서비스-아키텍처) | [12월 14일 변경 기록](https://github.com/ljh8450/oneul-shareroom/wiki/26%E2%80%9012%E2%80%9014) | [초기 개발 기획안](https://github.com/ljh8450/oneul-shareroom/wiki/초기-개발-기획안)
+[서비스 열기](https://oneul-shareroom.onrender.com/) | [Galaxy S25 시연 영상 · 48초](https://raw.githubusercontent.com/wiki/ljh8450/oneul-shareroom/26-12-15-assets/galaxy-tour.mp4) | [서비스 아키텍처](https://github.com/ljh8450/oneul-shareroom/wiki/서비스-아키텍처) | [12월 14일 변경 기록](https://github.com/ljh8450/oneul-shareroom/wiki/26%E2%80%9012%E2%80%9014) | [초기 개발 기획안](https://github.com/ljh8450/oneul-shareroom/wiki/초기-개발-기획안)
 
 ## 한 번의 모임이 다음 모임으로 이어지는 과정
 
@@ -17,13 +17,17 @@
 | 모임 후 | 확정한 다음 일정과 내 준비를 확인한다. | 회의록을 공유하고 다음 회차의 시각과 담당자를 확정한다. |
 | 다음 방문 | 내 담당 업무를 마치고 동료에게 응원을 보낸다. | 팀의 주간 달성 현황을 보고 남은 일을 조율한다. |
 
-### 모바일 개선판 미리 보기
+### 모바일과 데스크톱에서 오늘과 팀 업무 보기
 
-![오늘의 일정과 월간 달력, 요일별 할 일과 루틴 완료 기록](https://raw.githubusercontent.com/wiki/ljh8450/oneul-shareroom/26-12-15-assets/planner-views.png)
+휴대폰에서는 상단 메뉴에서 한 화면씩 골라 본다. 데스크톱에서는 같은 메뉴를 누르면 해당 위치로 이동한다. 팀의 **업무·응원**에서 **내 담당만**과 **진행 중**을 함께 선택하면 내가 진행 중인 일만 남는다.
 
-[오늘](https://github.com/ljh8450/oneul-shareroom/blob/main/docs/readme/today.png) · [월간 달력](https://github.com/ljh8450/oneul-shareroom/blob/main/docs/readme/calendar.png) · [주간 통계](https://github.com/ljh8450/oneul-shareroom/blob/main/docs/readme/week.png) · [AI 초안](https://github.com/ljh8450/oneul-shareroom/blob/main/docs/readme/ai.png)
+![오늘의 일정과 월간 달력, 요일별 할 일과 루틴 완료 기록](https://raw.githubusercontent.com/wiki/ljh8450/oneul-shareroom/26-12-15-assets/planner-views.png?v=4b93c0b)
 
-모바일 크기의 Chrome에서 예시 데이터로 확인한 개발 화면이다. **오늘 → 회고**에서 돌아볼 일정을 고른다. 다른 날로 옮길 미완료 할 일은 따로 고르며 마감은 유지된다. **오늘 → 통계**에서 한 주 동안 실제로 마친 할 일과 루틴을 요일별로 볼 수 있다.
+[오늘](https://github.com/ljh8450/oneul-shareroom/blob/main/docs/readme/today.png) · [월간 달력](https://github.com/ljh8450/oneul-shareroom/blob/main/docs/readme/calendar.png) · [주간 통계](https://github.com/ljh8450/oneul-shareroom/blob/main/docs/readme/week.png) · [AI 초안](https://github.com/ljh8450/oneul-shareroom/blob/main/docs/readme/ai.png) · [루틴](https://github.com/ljh8450/oneul-shareroom/blob/main/docs/readme/routine.png) · [팀 업무](https://github.com/ljh8450/oneul-shareroom/blob/main/docs/readme/team.png) · [데스크톱](https://github.com/ljh8450/oneul-shareroom/blob/main/docs/readme/desktop.png)
+
+[48초 영상](https://raw.githubusercontent.com/wiki/ljh8450/oneul-shareroom/26-12-15-assets/galaxy-tour.mp4)은 2026년 12월 15일 Galaxy S25에서 예시 데이터로 촬영한 화면에 설명을 붙였다.
+
+**오늘 → 회고**에서 돌아볼 일정을 고른다. 다른 날로 옮길 미완료 할 일은 따로 고르며 마감은 유지된다. **오늘 → 통계**에서 한 주 동안 실제로 마친 할 일과 루틴을 요일별로 볼 수 있다.
 
 친구 추가에는 24시간 동안 한 명이 쓸 수 있는 QR과 링크를 사용한다. 친구 메모는 본인에게만 보인다. 팀장이 입력한 직책은 팀원에게 보이며 권한에는 영향을 주지 않는다.
 
@@ -31,7 +35,7 @@
 
 | 상태 | 제공하는 경험 |
 | --- | --- |
-| 오픈 베타에서 개인이 쓰는 기능 | 개인 일정과 할 일, 집중 시간, 내 준비, 친구와 1대1 채팅, 팀 없이 보내는 일반 문의 |
+| 오픈 베타에서 개인이 쓰는 기능 | 개인 일정과 할 일, 루틴, 회고와 주간 통계, AI 초안, 집중 시간, 내 준비, 친구와 1대1 채팅, 팀 없이 보내는 일반 문의 |
 | 오픈 베타에서 팀과 쓰는 기능 | 초대와 회차 준비, 업무와 주간 요약, 응원, 팀 채팅, 통화와 발표, 회차별 대화와 파일, 공지와 회의록 |
 | 처음 시작할 때 | Google로 로그인한 뒤 오늘에서 일정을 등록하거나 팀에서 모임을 만든다. 첫 이용 안내는 프로필 설정 → 도움말에서 다시 열 수 있다. |
 
