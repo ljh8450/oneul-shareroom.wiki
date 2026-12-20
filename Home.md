@@ -4,7 +4,7 @@
 
 오늘 화면에서 내 일정과 할 일을 확인하고 모임에서 맡은 준비도 함께 관리한다. 팀원은 회차를 열어 다음 모임 시간과 발표 자료를 찾을 수 있다.
 
-[서비스 열기](https://oneul-shareroom.onrender.com/) | [Galaxy S25 시연 영상 · 48초](https://raw.githubusercontent.com/wiki/ljh8450/oneul-shareroom/26-12-15-assets/galaxy-tour.mp4) | [서비스 아키텍처](https://github.com/ljh8450/oneul-shareroom/wiki/서비스-아키텍처) | [12월 14일 변경 기록](https://github.com/ljh8450/oneul-shareroom/wiki/26%E2%80%9012%E2%80%9014) | [초기 개발 기획안](https://github.com/ljh8450/oneul-shareroom/wiki/초기-개발-기획안)
+[서비스 열기](https://oneul-shareroom.onrender.com/) | [Galaxy S25 시연 영상 · 48초](https://raw.githubusercontent.com/wiki/ljh8450/oneul-shareroom/26-12-15-assets/galaxy-tour.mp4) | [서비스 아키텍처](https://github.com/ljh8450/oneul-shareroom/wiki/서비스-아키텍처) | [12월 20일 변경 기록](https://github.com/ljh8450/oneul-shareroom/wiki/26%E2%80%9012%E2%80%9020) | [초기 개발 기획안](https://github.com/ljh8450/oneul-shareroom/wiki/초기-개발-기획안)
 
 ## 한 번의 모임이 다음 모임으로 이어지는 과정
 
@@ -59,6 +59,7 @@
 
 [프로젝트 README](https://github.com/ljh8450/oneul-shareroom) | [개발 설계 자료](https://github.com/ljh8450/oneul-shareroom/wiki/개발-설계-자료) | [기록 양식](https://github.com/ljh8450/oneul-shareroom/wiki/Daily-Log-Template)
 
+- [26-12-20](https://github.com/ljh8450/oneul-shareroom/wiki/26%E2%80%9012%E2%80%9020) 다음 모임과 남은 준비, 응원 시각과 하트, 개인·모임 알림과 iPhone 설치 및 운영 푸시 점검
 - [26-12-14](https://github.com/ljh8450/oneul-shareroom/wiki/26%E2%80%9012%E2%80%9014) 오픈 베타, 세 가지 채팅과 파일 공유, 공지 메뉴, 집중 시간과 팀 업무, 응원, 고객센터
 - [26-12-13](https://github.com/ljh8450/oneul-shareroom/wiki/26%E2%80%9012%E2%80%9013) 오늘 첫 화면과 알림 개선 및 14일 새벽 후속 병합
 - [26-12-12](https://github.com/ljh8450/oneul-shareroom/wiki/26%E2%80%9012%E2%80%9012) 모바일 빠른 입력과 회차 마무리
